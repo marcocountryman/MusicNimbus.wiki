@@ -19,7 +19,8 @@ MusicNimbus is a clone of the popular music sharing website, SoundCloud. With So
 * Users can see the length of songs and progress of songs as they play.
 
 ## 5. Comments (1 Day)
-* Logged in users can leave comments on songs they discover and songs on other user's page.
+* Logged in users can leave comments on songs.
+* Songs can be on home page, user page, or other user's page.
 
 ## 6. User Pages (2 Days)
 * Logged in users will have a personal page where they can showcase their songs.
