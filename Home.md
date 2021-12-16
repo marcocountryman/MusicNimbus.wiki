@@ -1,7 +1,7 @@
 Welcome to the MusicNimbus wiki! Come and visit [here.](https://github.com/marcocountryman/MusicNimbus)
 
 [MVP LIST](https://github.com/marcocountryman/MusicNimbus/wiki/MVP-LIST)
-[Database Schema]()
+[Database Schema](https://github.com/marcocountryman/MusicNimbus/wiki/Frontend-Routes-and-Components)
 [Backend Routes]()
 [Frontend Routes and Components]()
 [Sample State]()
