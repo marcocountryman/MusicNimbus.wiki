@@ -30,6 +30,18 @@
 * index on `uploader_id`
 * `uploader_id` is a reference to a `user`
 
+## `comments`
 
+| column name  | data type  | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key  |
+| `content` | string  | not null  |
+| `song_id`  | integer  | not null, indexed, foreign key  |
+| `commenter_id`  | integer  | not null, indexed, foreign key  |
+| `created_at`  | datetime  | not null  |
+| `updated_at` | date time | not null|
 
-// Indexed items will b
+* index on `song_id`
+* index on `commenter_id`
+* `song_id` is a reference to a `song`
+* `commenter_id` is a reference to a `user`
