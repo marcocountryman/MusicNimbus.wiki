@@ -51,7 +51,7 @@
 
 # Bonus
 
-## playlists
+## `playlists`
 
 | column name  | data type  | details  |
 |---|---|---|
