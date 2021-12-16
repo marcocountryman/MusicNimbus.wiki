@@ -4,7 +4,7 @@ MusicNimbus is a clone of the popular music sharing website, SoundCloud. With So
 
 ## 1. Hosting on Heroku (1/2 Day)
 
-## 2. Homepage/User interface (2 1/2 Days)
+## 2. Homepage/User Auth (2 1/2 Days)
 * On the homepage, new users can create an account and existing users can sign in.
 * Upon sign in, users will be brought to their show page.
 * A demo login will be available giving perusers full access to a demo profile.
