@@ -1,3 +1,3 @@
-Welcome to the MusicNimbus wiki! Come and visit (here)[https://github.com/marcocountryman/MusicNimbus]
+Welcome to the MusicNimbus wiki! Come and visit [here](https://github.com/marcocountryman/MusicNimbus)
 
 [MVP LIST](https://github.com/marcocountryman/MusicNimbus/wiki/MVP-LIST)
