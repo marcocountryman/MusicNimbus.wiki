@@ -15,3 +15,21 @@
 * index on `session_token, unique: true`
 
 // Indexed items will be used for search purposes.
+
+## `songs`
+
+| column name  | date type  | details  |
+|---|---|---|
+| `id`   | integer  | not null, primary key  |
+| `title` | string  | not null, indexed  |
+| `uploaded_id`  | integer  | not null, indexed, foreign key  |
+| `created_at` | datetime  | not null  |
+| `updated_at` | datetime  | not null  |
+
+* index on `title`
+* index on `uploader_id`
+* `uploader_id` is a reference to a `user`
+
+
+
+// Indexed items will b
