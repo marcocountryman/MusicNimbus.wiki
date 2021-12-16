@@ -29,6 +29,7 @@
 * index on `title`
 * index on `uploader_id`
 * `uploader_id` is a reference to a `user`
+* `user` will have many `songs`
 
 ## `comments`
 
@@ -39,9 +40,28 @@
 | `song_id`  | integer  | not null, indexed, foreign key  |
 | `commenter_id`  | integer  | not null, indexed, foreign key  |
 | `created_at`  | datetime  | not null  |
-| `updated_at` | date time | not null|
+| `updated_at` | datetime | not null|
 
 * index on `song_id`
 * index on `commenter_id`
 * `song_id` is a reference to a `song`
 * `commenter_id` is a reference to a `user`
+* `user` will have many `comments`
+* `comment` will belong to `user`
+
+# Bonus
+
+| column name  | data type  | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key  |
+| `title`  | string  | not null, indexed  |
+| `song_id`  | integer  | not null, foreign key  |
+| `user_id` | integer  | not null, foreign key  |
+| `created_at`  | datetime  | not null  |
+| `updated_at` | datetime | not null |
+
+* index on `title`
+* `song_id` is a reference to a `song`
+* `user_id` is a reference to a `user`
+* playlist will belong to a `user`
+* playlist will have many `songs`
