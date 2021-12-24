@@ -33,7 +33,7 @@
 * `/home`
      * `SongForm`
      * `SongsIndex`
-          *`SongIndexItem`
+          * `SongIndexItem`
 
 ## Modals
 * Sign Up
