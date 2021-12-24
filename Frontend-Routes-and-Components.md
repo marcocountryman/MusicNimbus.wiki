@@ -23,5 +23,20 @@
      * `Profile Tabs`
           * `SongsIndex`
                * `SongsIndexItem`
+* `/comments/:commentId`
+     * `CommentsIndex`
+          * `CommentIndexItem`
+
+## If logged in:
+* `/`(exact)
+     * Redirects to `/home`
+* `/home`
+     * `SongForm`
+     * `SongsIndex`
+          *`SongIndexItem`
+
+## Modals
+* Sign Up
+
 
      
