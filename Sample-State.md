@@ -5,17 +5,20 @@
             1: {
                 id: 1,
                 email: "therealslimshady@hotmail.com",
-                displayName: "Marshall"
+                displayName: "Marshall",
+                age: 40
               },
             23: {
                 id: 23,
                 email: "bluecluesrules@nick.com",
-                displayName: "steve"
+                displayName: "steve",
+                age: 28
               },
             69: {
                 id: 69,
                 email: "rocketpower@hotmail.com",
-                displayName: "Otto"
+                displayName: "Otto",
+                age: 35
               },
         },
         songs: {
