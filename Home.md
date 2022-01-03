@@ -1,4 +1,4 @@
-Welcome to the MusicNimbus wiki! Come and visit [here.](https://github.com/marcocountryman/MusicNimbus)
+Welcome to the MusicNimbus wiki! Come and visit [here.](https://music-nimbus.herokuapp.com/#/)
 
 * [MVP LIST](https://github.com/marcocountryman/MusicNimbus/wiki/MVP-LIST)
 * [Database Schema](https://github.com/marcocountryman/MusicNimbus/wiki/Database-Schema)
